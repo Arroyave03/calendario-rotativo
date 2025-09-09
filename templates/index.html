@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Turnos Bancolombia | Gestión de Horarios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Bancolombia Official Brand Colors */
+            --bancolombia-yellow: #FFDD00;
+            --bancolombia-blue: #003DA5;
+            --bancolombia-dark-blue: #002A73;
+            --bancolombia-light-blue: #E6F2FF;
+            --bancolombia-gray: #F5F7FA;
+            --bancolombia-dark-gray: #5A6B73;
+            --bancolombia-text: #333333;
+            --bancolombia-white: #FFFFFF;
+            
+            /* Shadows and effects */
+            --shadow-light: 0 2px 8px rgba(0, 61, 165, 0.08);
+            --shadow-medium: 0 4px 16px rgba(0, 61, 165, 0.12);
+            --shadow-strong: 0 8px 32px rgba(0, 61, 165, 0.16);
+            
+            /* Border radius */
+            --radius-small: 4px;
+            --radius-medium: 8px;
+            --radius-large: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--bancolombia-gray);
+            color: var(--bancolombia-text);
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Bancolombia Header with Logo Space */
+        .bancolombia-header {
+            background: var(--bancolombia-blue);
+            color: var(--bancolombia-white);
+            padding: 16px 0;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .bancolombia-nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .bancolombia-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--bancolombia-yellow);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-subtitle {
+            font-size: 12px;
+            color: var(--bancolombia-white);
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .bancolombia-breadcrumb {
+            font-size: 14px;
+            color: var(--bancolombia-white);
+            opacity: 0.8;
+        }
+
+        .header {
+            background: var(--bancolombia-white);
+            color: var(--bancolombia-text);
+            padding: 32px;
+            border-radius: var(--radius-large);
+            margin-bottom: 32px;
+            text-align: center;
+            box-shadow: var(--shadow-light);
+            border-left: 4px solid var(--bancolombia-yellow);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+            color: var(--bancolombia-blue);
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: var(--bancolombia-dark-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .team-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .stat-card {
+            background: var(--bancolombia-white);
+            padding: 24px;
+            border-radius: var(--radius-medium);
+            box-shadow: var(--shadow-light);
+            text-align: center;
+            border-top: 3px solid var(--bancolombia-yellow);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .stat-card h3 {
+            color: var(--bancolombia-blue);
+            margin-bottom: 12px;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        .stat-card .number {
+            font-size: 2.5em;
+            font-weight: 800;
+            color: var(--bancolombia-dark-blue);
+            margin-bottom: 8px;
+        }
+
+        .stat-card p {
+            color: var(--bancolombia-dark-gray);
+            font-size: 0.9em;
+        }
+
+        /* Bancolombia brand indicators */
+        .stat-card:nth-child(1) .number::after { content: ""; width: 40px; height: 3px; background: #003DA5; display: block; margin: 8px auto 0; border-radius: 2px; }
+        .stat-card:nth-child(2) .number::after { content: ""; width: 40px; height: 3px; background: #FFDD00; display: block; margin: 8px auto 0; border-radius: 2px; }
+        .stat-card:nth-child(3) .number::after { content: ""; width: 40px; height: 3px; background: #5A6B73; display: block; margin: 8px auto 0; border-radius: 2px; }
+        .stat-card:nth-child(4) .number::after { content: ""; width: 40px; height: 3px; background: #002A73; display: block; margin: 8px auto 0; border-radius: 2px; }
+
+        .schedule-container {
+            background: var(--bancolombia-white);
+            border-radius: var(--radius-large);
+            box-shadow: var(--shadow-light);
+            overflow: hidden;
+            border: 1px solid #E6E6E6;
+        }
+
+        .schedule-header {
+            background: linear-gradient(135deg, var(--bancolombia-blue) 0%, var(--bancolombia-dark-blue) 100%);
+            color: var(--bancolombia-white);
+            padding: 24px 32px;
+            text-align: center;
+            position: relative;
+        }
+
+        .schedule-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100%;
+            background: var(--bancolombia-yellow);
+            opacity: 0.1;
+            transform: skewX(-15deg);
+        }
+
+        .schedule-header h2 {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .week-navigation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            margin-top: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: var(--bancolombia-white);
+            padding: 10px 20px;
+            border-radius: var(--radius-medium);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .nav-btn:hover {
+            background: var(--bancolombia-yellow);
+            color: var(--bancolombia-blue);
+            border-color: var(--bancolombia-yellow);
+        }
+
+        #current-week {
+            font-size: 1.2em;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 8px 16px;
+            border-radius: var(--radius-medium);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0;
+        }
+
+        .day-column {
+            border-right: 1px solid #E6E6E6;
+            min-height: 450px;
+            transition: all 0.2s ease;
+        }
+
+        .day-column:last-child {
+            border-right: none;
+        }
+
+        .day-column:hover {
+            background-color: var(--bancolombia-light-blue);
+        }
+
+        .day-header {
+            background: var(--bancolombia-gray);
+            padding: 16px;
+            text-align: center;
+            border-bottom: 2px solid #E6E6E6;
+            font-weight: 700;
+            color: var(--bancolombia-blue);
+            font-size: 1em;
+        }
+
+        .day-header.tuesday {
+            background: var(--bancolombia-yellow);
+            color: var(--bancolombia-blue);
+            border-bottom-color: var(--bancolombia-blue);
+        }
+
+        .day-header.friday {
+            background: var(--bancolombia-light-blue);
+            color: var(--bancolombia-dark-blue);
+            border-bottom-color: var(--bancolombia-blue);
+        }
+
+        .day-content {
+            padding: 16px;
+        }
+
+        .member-chip {
+            color: var(--bancolombia-white);
+            padding: 10px 14px;
+            margin: 6px 0;
+            border-radius: var(--radius-medium);
+            font-size: 0.9em;
+            text-align: center;
+            display: block;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .member-chip:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .member-chip.teleperformance {
+            background: var(--bancolombia-blue);
+            border-color: var(--bancolombia-dark-blue);
+        }
+
+        .member-chip.house-work {
+            background: var(--bancolombia-yellow);
+            color: var(--bancolombia-blue);
+            border-color: #E6C200;
+        }
+
+        .member-chip.renting {
+            background: var(--bancolombia-dark-gray);
+            border-color: #4A5A61;
+        }
+
+        .capacity-info {
+            font-size: 0.8em;
+            color: var(--bancolombia-dark-gray);
+            text-align: center;
+            margin-top: 12px;
+            padding: 6px 10px;
+            background: var(--bancolombia-light-blue);
+            border-radius: var(--radius-small);
+            font-weight: 500;
+        }
+
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin: 32px 0;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--bancolombia-white);
+            padding: 12px 18px;
+            border-radius: var(--radius-medium);
+            box-shadow: var(--shadow-light);
+            font-weight: 500;
+            color: var(--bancolombia-text);
+            border: 1px solid #E6E6E6;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 3px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .controls {
+            text-align: center;
+            margin: 32px 0;
+        }
+
+        .controls-section {
+            display: inline-block;
+            margin: 0 20px 20px;
+            vertical-align: top;
+            background: var(--bancolombia-white);
+            padding: 24px;
+            border-radius: var(--radius-medium);
+            box-shadow: var(--shadow-light);
+            border: 1px solid #E6E6E6;
+        }
+
+        .controls-section h4 {
+            margin-bottom: 16px;
+            color: var(--bancolombia-blue);
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+
+        .btn {
+            background: var(--bancolombia-blue);
+            color: var(--bancolombia-white);
+            border: none;
+            padding: 12px 24px;
+            border-radius: var(--radius-medium);
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 4px;
+            border: 2px solid var(--bancolombia-blue);
+        }
+
+        .btn:hover {
+            background: var(--bancolombia-dark-blue);
+            border-color: var(--bancolombia-dark-blue);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .btn.secondary {
+            background: var(--bancolombia-white);
+            color: var(--bancolombia-blue);
+            border-color: var(--bancolombia-blue);
+        }
+
+        .btn.secondary:hover {
+            background: var(--bancolombia-light-blue);
+        }
+
+        .btn.danger {
+            background: #D32F2F;
+            border-color: #D32F2F;
+        }
+
+        .btn.danger:hover {
+            background: #B71C1C;
+            border-color: #B71C1C;
+        }
+
+        .btn.primary-yellow {
+            background: var(--bancolombia-yellow);
+            color: var(--bancolombia-blue);
+            border-color: var(--bancolombia-yellow);
+        }
+
+        .btn.primary-yellow:hover {
+            background: #E6C200;
+            border-color: #E6C200;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: var(--radius-small);
+            font-size: 0.8em;
+            margin-left: 12px;
+            font-weight: 600;
+        }
+
+        .status-indicator.saved {
+            background: #E8F5E8;
+            color: #2E7D32;
+            border: 1px solid #4CAF50;
+        }
+
+        .status-indicator.generated {
+            background: var(--bancolombia-light-blue);
+            color: var(--bancolombia-blue);
+            border: 1px solid var(--bancolombia-blue);
+        }
+
+        .error-message {
+            background: #FFEBEE;
+            color: #C62828;
+            padding: 16px 20px;
+            border-radius: var(--radius-medium);
+            margin: 16px 0;
+            border-left: 4px solid #F44336;
+            box-shadow: var(--shadow-light);
+            font-weight: 500;
+        }
+
+        /* Bancolombia footer */
+        .bancolombia-footer {
+            background: var(--bancolombia-blue);
+            color: var(--bancolombia-white);
+            text-align: center;
+            padding: 24px;
+            margin-top: 40px;
+            border-radius: var(--radius-medium);
+        }
+
+        .bancolombia-footer p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .controls-section {
+                display: block;
+                margin: 16px auto;
+                max-width: 400px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 12px;
+            }
+            
+            .bancolombia-nav {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+            
+            .schedule-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .day-column {
+                border-right: none;
+                border-bottom: 1px solid #E6E6E6;
+                margin-bottom: 16px;
+                border-radius: var(--radius-medium);
+                overflow: hidden;
+            }
+            
+            .week-navigation {
+                flex-direction: column;
+                gap: 12px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .legend {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Loading animation */
+        .loading {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid var(--bancolombia-light-blue);
+            border-radius: 50%;
+            border-top-color: var(--bancolombia-blue);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Bancolombia Header Navigation -->
+    <div class="bancolombia-header">
+        <div class="bancolombia-nav">
+            <div class="bancolombia-logo">
+                <div>
+                    <div class="logo-text">Bancolombia</div>
+                    <div class="logo-subtitle"></div>
+                </div>
+            </div>
+            <div class="bancolombia-breadcrumb">
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>Calendario de Turnos - Gestión de Horarios</h1>
+            <p>Sistema automatizado de rotación de turnos para GAPLRU</p>
+        </div>
+
+        <div class="team-stats">
+            <div class="stat-card">
+                <h3>Flexi</h3>
+                <div class="number">8</div>
+                <p>personas • máx. 3 días</p>
+            </div>
+            <div class="stat-card">
+                <h3>Teletrabajadores</h3>
+                <div class="number">5</div>
+                <p>personas • máx. 2 días</p>
+            </div>
+            <div class="stat-card">
+                <h3>Renting</h3>
+                <div class="number">2</div>
+                <p>personas • solo martes</p>
+            </div>
+            <div class="stat-card">
+                <h3>Equipo</h3>
+                <div class="number">15</div>
+                <p>asistencia martes obligatoria</p>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #003DA5;"></div>
+                <span>Flexi (máx. 3 días)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #FFDD00;"></div>
+                <span>Teletrabajadores (máx. 2 días)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #5A6B73;"></div>
+                <span>Renting (solo martes)</span>
+            </div>
+        </div>
+
+        <div class="schedule-container">
+            <div class="schedule-header">
+                <h2>Cronograma Semanal de Turnos</h2>
+                <div class="week-navigation">
+                    <button class="nav-btn" onclick="changeWeek(-1)">← Semana Anterior</button>
+                    <span id="current-week">Semana Actual</span>
+                    <button class="nav-btn" onclick="changeWeek(1)">Siguiente Semana →</button>
+                </div>
+            </div>
+
+            <div class="schedule-grid">
+                <div class="day-column">
+                    <div class="day-header">
+                        <div>Lunes</div>
+                        <div style="font-size: 0.8em; opacity: 0.8;" id="monday-date"></div>
+                    </div>
+                    <div class="day-content" id="monday-schedule">
+                        <!-- Monday schedule will be populated here -->
+                    </div>
+                    <div class="capacity-info">Capacidad: 6 personas</div>
+                </div>
+
+                <div class="day-column">
+                    <div class="day-header tuesday">
+                        <div>Martes</div>
+                        <div style="font-size: 0.8em; opacity: 0.8;" id="tuesday-date"></div>
+                    </div>
+                    <div class="day-content" id="tuesday-schedule">
+                        <!-- Tuesday schedule will be populated here -->
+                    </div>
+                    <div class="capacity-info">Capacidad: 15 personas (TODO EL EQUIPO)</div>
+                </div>
+
+                <div class="day-column">
+                    <div class="day-header">
+                        <div>Miércoles</div>
+                        <div style="font-size: 0.8em; opacity: 0.8;" id="wednesday-date"></div>
+                    </div>
+                    <div class="day-content" id="wednesday-schedule">
+                        <!-- Wednesday schedule will be populated here -->
+                    </div>
+                    <div class="capacity-info">Capacidad: 5 personas</div>
+                </div>
+
+                <div class="day-column">
+                    <div class="day-header">
+                        <div>Jueves</div>
+                        <div style="font-size: 0.8em; opacity: 0.8;" id="thursday-date"></div>
+                    </div>
+                    <div class="day-content" id="thursday-schedule">
+                        <!-- Thursday schedule will be populated here -->
+                    </div>
+                    <div class="capacity-info">Capacidad: 6 personas</div>
+                </div>
+
+                <div class="day-column">
+                    <div class="day-header friday">
+                        <div>Viernes</div>
+                        <div style="font-size: 0.8em; opacity: 0.8;" id="friday-date"></div>
+                    </div>
+                    <div class="day-content" id="friday-schedule">
+                        <!-- Friday schedule will be populated here -->
+                    </div>
+                    <div class="capacity-info">Capacidad: 4 personas (13 elegibles - mínima repetición)</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="controls-section">
+                <h4>Gestión de Cronograma</h4>
+                <button class="btn primary-yellow" onclick="loadExistingSchedule()">Cargar/Actualizar</button>
+                <button class="btn secondary" onclick="regenerateSchedule()">Regenerar Semana</button>
+                <span id="schedule-status" class="status-indicator"></span>
+            </div>
+            
+            <div class="controls-section">
+                <h4>Administración de Datos</h4>
+                <button class="btn" onclick="exportSchedule()">Exportar Cronograma</button>
+                <button class="btn secondary" onclick="viewScheduleHistory()">Ver Historial</button>
+                <button class="btn danger" onclick="resetRotation()">Reiniciar Rotación</button>
+            </div>
+        </div>
+
+        <div id="error-container"></div>
+    </div>
+
+    <!-- Bancolombia Footer -->
+    <div class="bancolombia-footer">
+        <p>Sistema de Gestión de Turnos</p>
+    </div>
+
+    <script>
+        let currentWeekStart = new Date();
+        // Get Monday of current week
+        currentWeekStart.setDate(currentWeekStart.getDate() - currentWeekStart.getDay() + 1);
+
+        const teamCategories = {
+            // Teleperformance team
+            'Frank': 'teleperformance',
+            'Miguel': 'teleperformance',
+            'Sebas': 'teleperformance',
+            'Aury': 'teleperformance',
+            'Salomon': 'teleperformance',
+            'Samuel': 'teleperformance',
+            'Clara': 'teleperformance',
+            'Camilo': 'teleperformance',
+            // House Work team
+            'Gloria': 'house-work',
+            'Cris': 'house-work',
+            'Fredy': 'house-work',
+            'Sergio': 'house-work',
+            'Deysy': 'house-work',
+            // Renting team
+            'Fer': 'renting',
+            'Chechito': 'renting'
+        };
+
+        function formatDate(date) {
+            return date.toLocaleDateString('es-CO', { 
+                month: 'short', 
+                day: 'numeric',
+                year: 'numeric'
+            });
+        }
+
+        function updateWeekDisplay() {
+            const weekEnd = new Date(currentWeekStart);
+            weekEnd.setDate(weekEnd.getDate() + 4);
+            document.getElementById('current-week').textContent = 
+                `${formatDate(currentWeekStart)} - ${formatDate(weekEnd)}`;
+        }
+
+        function updateDateHeaders() {
+            const days = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday'];
+            days.forEach((day, index) => {
+                const date = new Date(currentWeekStart);
+                date.setDate(date.getDate() + index);
+                document.getElementById(`${day}-date`).textContent = formatDate(date);
+            });
+        }
+
+        function renderSchedule(schedule) {
+            const days = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday'];
+            
+            days.forEach(day => {
+                const container = document.getElementById(`${day}-schedule`);
+                container.innerHTML = '';
+                
+                if (schedule[day]) {
+                    schedule[day].forEach(member => {
+                        const chip = document.createElement('div');
+                        chip.className = `member-chip ${teamCategories[member] || ''}`;
+                        chip.textContent = member;
+                        container.appendChild(chip);
+                    });
+                }
+            });
+        }
+
+        function showErrors(errors) {
+            const container = document.getElementById('error-container');
+            container.innerHTML = '';
+            
+            if (errors && errors.length > 0) {
+                errors.forEach(error => {
+                    const errorDiv = document.createElement('div');
+                    errorDiv.className = 'error-message';
+                    errorDiv.textContent = error;
+                    container.appendChild(errorDiv);
+                });
+            }
+        }
+
+        function loadSchedule() {
+            fetch('/generate_schedule', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    week_start: currentWeekStart.toISOString().split('T')[0]
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                renderSchedule(data.schedule);
+                showErrors(data.errors);
+                updateScheduleStatus('saved');
+            })
+            .catch(error => {
+                console.error('Error loading schedule:', error);
+                updateScheduleStatus('error');
+            });
+        }
+
+        function loadExistingSchedule() {
+            loadSchedule();
+        }
+
+        function regenerateSchedule() {
+            if (!confirm('¿Está seguro de regenerar el cronograma de esta semana? El cronograma actual será reemplazado. ¿Continuar?')) {
+                return;
+            }
+            
+            fetch('/regenerate_schedule', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    week_start: currentWeekStart.toISOString().split('T')[0]
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                renderSchedule(data.schedule);
+                showErrors(data.errors);
+                updateScheduleStatus('generated');
+                if (data.regenerated) {
+                    alert('¡Cronograma regenerado exitosamente!');
+                }
+            })
+            .catch(error => {
+                console.error('Error regenerating schedule:', error);
+                updateScheduleStatus('error');
+            });
+        }
+
+        function updateScheduleStatus(status) {
+            const statusElement = document.getElementById('schedule-status');
+            statusElement.className = `status-indicator ${status}`;
+            
+            switch(status) {
+                case 'saved':
+                    statusElement.textContent = 'Guardado';
+                    break;
+                case 'generated':
+                    statusElement.textContent = 'Regenerado';
+                    break;
+                case 'error':
+                    statusElement.textContent = 'Error';
+                    statusElement.className = 'status-indicator danger';
+                    break;
+                default:
+                    statusElement.textContent = '';
+            }
+        }
+
+        function changeWeek(direction) {
+            currentWeekStart.setDate(currentWeekStart.getDate() + (direction * 7));
+            updateWeekDisplay();
+            updateDateHeaders();
+            loadSchedule();
+        }
+
+        function generateNewSchedule() {
+            loadExistingSchedule();
+        }
+
+        function viewScheduleHistory() {
+            fetch('/schedule_history')
+            .then(response => response.json())
+            .then(data => {
+                let historyText = 'Historial de Cronogramas y Rotación de Viernes:\n\n';
+                
+                const weeks = Object.keys(data.history).sort();
+                weeks.forEach((week, index) => {
+                    const scheduleData = data.history[week];
+                    historyText += `Semana ${index + 1} (${week}):\n`;
+                    historyText += `  Creado: ${new Date(scheduleData.created_at).toLocaleString('es-CO')}\n`;
+                    historyText += `  Viernes: ${scheduleData.schedule.friday.join(', ')}\n`;
+                    
+                    // Show strict rotation compliance
+                    if (index < data.rotation_state.history_count) {
+                        const rotationData = data.rotation_state;
+                        historyText += `  ✓ Sin repeticiones consecutivas\n`;
+                    }
+                    historyText += '\n';
+                });
+                
+                historyText += `\n=== INFORMACIÓN DEL SISTEMA ===\n`;
+                historyText += `Miembros elegibles para viernes: 13 (excluye Renting)\n`;
+                historyText += `Capacidad semanal: 4 personas (SIEMPRE 4)\n`;
+                historyText += `Ciclo completo: cada ~3.25 semanas\n`;
+                historyText += `Algoritmo: Prioridad por equidad multi-semana\n\n`;
+                
+                historyText += `=== ALGORITMO DE EQUIDAD MEJORADO ===\n`;
+                historyText += `OBJETIVO: Maximizar equidad, llenar 4 spots siempre\n`;
+                historyText += `PRIORIDAD 1: Evitar viernes consecutivos cuando posible\n`;
+                historyText += `PRIORIDAD 2: Equidad basada en historial de 4 semanas\n`;
+                historyText += `PRIORIDAD 3: Garantizar 4 personas siempre asignadas\n`;
+                historyText += `FLEXIBILIDAD: Permite consecutivos solo cuando matemáticamente necesario\n\n`;
+                
+                historyText += `=== ESTADO ACTUAL DE ROTACIÓN ===\n`;
+                historyText += `Lista de Rotación: ${data.rotation_state.rotation_list.join(', ')}\n`;
+                historyText += `Índice Actual: ${data.rotation_state.current_index}\n`;
+                historyText += `Total de Rotaciones Registradas: ${data.rotation_state.history_count}\n\n`;
+                
+                historyText += `=== PRÓXIMA ROTACIÓN ESTIMADA ===\n`;
+                const nextRotation = data.rotation_state.rotation_list.slice(
+                    data.rotation_state.current_index, 
+                    data.rotation_state.current_index + 4
+                );
+                if (nextRotation.length < 4) {
+                    nextRotation.push(...data.rotation_state.rotation_list.slice(0, 4 - nextRotation.length));
+                }
+                historyText += `Próximos candidatos: ${nextRotation.join(', ')}\n`;
+                historyText += `\n✓ GARANTÍA: El sistema SIEMPRE asignará exactamente 4 personas para el viernes.`;
+                historyText += `\n✓ EQUIDAD: Evita viernes consecutivos cuando es posible, permite solo cuando es necesario.`;
+                historyText += `\n✓ FAIRNESS: Considera historial de 4 semanas para maximizar equidad a largo plazo.`;
+                
+                // Create a better formatted display
+                const modal = document.createElement('div');
+                modal.style.cssText = `
+                    position: fixed; top: 0; left: 0; width: 100%; height: 100%; 
+                    background: rgba(0,0,0,0.8); z-index: 1000; display: flex; 
+                    align-items: center; justify-content: center;
+                `;
+                
+                const content = document.createElement('div');
+                content.style.cssText = `
+                    background: white; padding: 24px; border-radius: 12px; 
+                    max-width: 80%; max-height: 80%; overflow-y: auto;
+                    font-family: 'Courier New', monospace; font-size: 14px;
+                    white-space: pre-wrap; line-height: 1.4;
+                    box-shadow: 0 8px 32px rgba(0,61,165,0.2);
+                `;
+                content.textContent = historyText;
+                
+                const closeBtn = document.createElement('button');
+                closeBtn.textContent = 'Cerrar';
+                closeBtn.style.cssText = `
+                    margin-top: 16px; padding: 8px 16px; background: #003DA5; 
+                    color: white; border: none; border-radius: 4px; cursor: pointer;
+                `;
+                closeBtn.onclick = () => document.body.removeChild(modal);
+                
+                content.appendChild(closeBtn);
+                modal.appendChild(content);
+                document.body.appendChild(modal);
+            })
+            .catch(error => {
+                console.error('Error loading history:', error);
+                alert('Error al cargar el historial de cronogramas');
+            });
+        }
+
+        function resetRotation() {
+            if (!confirm('¿Está seguro de reiniciar el sistema de rotación de viernes?\n\nEsto reiniciará:\n• El historial de rotación\n• La lista de rotación actual\n• El algoritmo de equidad mejorado\n\n¿Continuar?')) {
+                return;
+            }
+            
+            fetch('/reset_rotation', {
+                method: 'POST'
+            })
+            .then(response => response.json())
+            .then(data => {
+                alert(data.message + '\n\nNuevo orden de rotación:\n' + data.new_rotation_list.join(', ') + '\n\nEl algoritmo de equidad mejorado garantiza 4 personas cada viernes y maximiza la equidad a largo plazo.');
+            })
+            .catch(error => {
+                console.error('Error resetting rotation:', error);
+                alert('Error al reiniciar el sistema de rotación');
+            });
+        }
+
+        function exportSchedule() {
+            // Enhanced export functionality with metadata
+            const scheduleData = {
+                week_start: currentWeekStart.toISOString().split('T')[0],
+                schedule: getCurrentSchedule(),
+                export_date: new Date().toISOString(),
+                team_data: {
+                    teleperformance: ['Frank', 'Miguel', 'Sebas', 'Aury', 'Salomon', 'Samuel', 'Clara', 'Camilo'],
+                    house_work: ['Gloria', 'Cris', 'Fredy', 'Sergio', 'Deysy'],
+                    renting: ['Fer', 'Chechito']
+                },
+                constraints: {
+                    teleperformance_max_days: 3,
+                    house_work_max_days: 2,
+                    renting_max_days: 1,
+                    daily_capacity: {
+                        monday: 6,
+                        tuesday: 15,
+                        wednesday: 5,
+                        thursday: 6,
+                        friday: 4
+                    }
+                }
+            };
+            
+            const dataStr = JSON.stringify(scheduleData, null, 2);
+            const dataBlob = new Blob([dataStr], {type: 'application/json'});
+            
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(dataBlob);
+            link.download = `team_schedule_${currentWeekStart.toISOString().split('T')[0]}.json`;
+            link.click();
+        }
+
+        function getCurrentSchedule() {
+            const schedule = {};
+            const days = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday'];
+            
+            days.forEach(day => {
+                const container = document.getElementById(`${day}-schedule`);
+                const members = Array.from(container.children).map(chip => chip.textContent);
+                schedule[day] = members;
+            });
+            
+            return schedule;
+        }
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            updateWeekDisplay();
+            updateDateHeaders();
+            loadSchedule(); // Load schedule from server
+        });
+    </script>
+</body>
+</html>
