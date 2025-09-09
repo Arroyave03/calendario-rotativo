@@ -1,4 +1,4 @@
-# 📅 Calendario de Turnos Bancolombia
+# 📅 Calendario de Turnos
 
 ## Descripción
 
@@ -15,11 +15,11 @@ Aplicación web moderna para la gestión automatizada de horarios de un equipo d
 
 ## 👥 Estructura del Equipo
 
-### Teleperformance (8 miembros)
+### Flexi (8 miembros)
 - Frank, Miguel, Sebas, Aury, Salomon, Samuel, Clara, Camilo
 - **Días laborales**: Máximo 3 días (incluyendo martes obligatorio)
 
-### House Work (5 miembros)
+### Tele (5 miembros)
 - Gloria, Cris, Fredy, Sergio, Deysy
 - **Días laborales**: Máximo 2 días (incluyendo martes obligatorio)
 
@@ -68,8 +68,8 @@ Aplicación web moderna para la gestión automatizada de horarios de un equipo d
 
 1. **Clonar el repositorio**:
    ```bash
-   git clone https://github.com/tu-usuario/calendario-turnos-bancolombia.git
-   cd calendario-turnos-bancolombia
+   git clone https://github.com/Arroyave03/calendario-rotativo.git
+   cd calendario-rotativo
    ```
 
 2. **Instalar dependencias**:
@@ -106,9 +106,7 @@ Aplicación web moderna para la gestión automatizada de horarios de un equipo d
 
 ## 🎨 Diseño y Marca
 
-La aplicación utiliza la identidad visual oficial de Bancolombia:
-
-- **Colores Principales**: Azul Bancolombia (#003DA5), Amarillo (#FFDD00)
+- **Colores Principales**: Azul (#003DA5), Amarillo (#FFDD00)
 - **Tipografía**: Open Sans (sin serifa moderna)
 - **Estilo**: Minimalista, profesional, accesible
 
@@ -186,4 +184,4 @@ Para soporte técnico o preguntas sobre el proyecto, por favor crear un issue en
 
 ---
 
-**Desarrollado con ❤️ para optimizar la gestión de horarios laborales**
+**Desarrollado para optimizar la gestión de horarios laborales**
