@@ -1,0 +1,291 @@
+{
+  "friday_rotation_index": 9,
+  "friday_rotation_list": [
+    "Fredy",
+    "Camilo",
+    "Sebas",
+    "Aury",
+    "Frank",
+    "Deysy",
+    "Clara",
+    "Gloria",
+    "Miguel",
+    "Samuel",
+    "Cris",
+    "Sergio",
+    "Salomon"
+  ],
+  "rotation_history": [
+    {
+      "selected_members": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury"
+      ],
+      "date": "2025-09-08T20:45:28.967418",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Frank": 0,
+        "Miguel": 0,
+        "Sebas": 0,
+        "Aury": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury"
+      ],
+      "date": "2025-09-08T20:45:29.967214",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Frank": 0,
+        "Miguel": 0,
+        "Sebas": 0,
+        "Aury": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo"
+      ],
+      "date": "2025-09-08T20:45:36.378143",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Salomon": 0,
+        "Samuel": 0,
+        "Clara": 0,
+        "Camilo": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio"
+      ],
+      "date": "2025-09-08T20:45:42.742123",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Gloria": 0,
+        "Cris": 0,
+        "Fredy": 0,
+        "Sergio": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Deysy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ],
+      "date": "2025-09-08T20:45:48.464205",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Deysy": 0,
+        "Frank": 30,
+        "Miguel": 30,
+        "Sebas": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara"
+      ],
+      "date": "2025-09-08T20:46:22.680924",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Aury": 20,
+        "Salomon": 30,
+        "Samuel": 30,
+        "Clara": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo"
+      ],
+      "date": "2025-09-08T20:46:44.986619",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Salomon": 0,
+        "Samuel": 0,
+        "Clara": 0,
+        "Camilo": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio"
+      ],
+      "date": "2025-09-08T20:46:47.317506",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Gloria": 0,
+        "Cris": 0,
+        "Fredy": 0,
+        "Sergio": 0
+      }
+    },
+    {
+      "selected_members": [
+        "Deysy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ],
+      "date": "2025-09-08T20:46:51.733950",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Deysy": 0,
+        "Frank": 30,
+        "Miguel": 30,
+        "Sebas": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara"
+      ],
+      "date": "2025-09-08T20:46:54.106061",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Aury": 20,
+        "Salomon": 30,
+        "Samuel": 30,
+        "Clara": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy"
+      ],
+      "date": "2025-09-08T20:46:55.911476",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Camilo": 20,
+        "Gloria": 30,
+        "Cris": 30,
+        "Fredy": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Sergio",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ],
+      "date": "2025-09-08T20:46:58.241185",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Sergio": 20,
+        "Frank": 30,
+        "Miguel": 30,
+        "Sebas": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Deysy",
+        "Aury",
+        "Salomon",
+        "Samuel"
+      ],
+      "date": "2025-09-08T20:47:00.194362",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Deysy": 20,
+        "Aury": 30,
+        "Salomon": 30,
+        "Samuel": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris"
+      ],
+      "date": "2025-09-08T20:47:01.850590",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Clara": 20,
+        "Camilo": 30,
+        "Gloria": 30,
+        "Cris": 30
+      }
+    },
+    {
+      "selected_members": [
+        "Fredy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ],
+      "date": "2025-09-08T20:47:03.170311",
+      "avoided_repetition": 4,
+      "consecutive_violations": 0,
+      "strict_rotation": true,
+      "fairness_scores": {
+        "Fredy": 20,
+        "Frank": 30,
+        "Miguel": 30,
+        "Sebas": 30
+      }
+    }
+  ],
+  "last_updated": "2025-09-08T20:47:03.170328"
+}

@@ -1,0 +1,769 @@
+{
+  "2025-09-08": {
+    "schedule": {
+      "monday": [
+        "Cris",
+        "Aury",
+        "Fredy",
+        "Frank",
+        "Miguel",
+        "Samuel"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Camilo",
+        "Gloria",
+        "Deysy",
+        "Sergio",
+        "Samuel"
+      ],
+      "thursday": [
+        "Sebas",
+        "Salomon",
+        "Camilo",
+        "Clara"
+      ],
+      "friday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury"
+      ]
+    },
+    "created_at": "2025-09-08T20:45:28.968546",
+    "week_start": "2025-09-08T00:00:00"
+  },
+  "2025-09-09": {
+    "schedule": {
+      "monday": [
+        "Camilo",
+        "Frank",
+        "Clara",
+        "Samuel",
+        "Fredy",
+        "Miguel"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Gloria",
+        "Sebas",
+        "Camilo",
+        "Cris",
+        "Clara"
+      ],
+      "thursday": [
+        "Salomon",
+        "Aury",
+        "Samuel",
+        "Sergio",
+        "Deysy"
+      ],
+      "friday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury"
+      ]
+    },
+    "created_at": "2025-09-08T20:45:29.968404",
+    "week_start": "2025-09-09T00:00:00"
+  },
+  "2025-09-15": {
+    "schedule": {
+      "monday": [
+        "Frank",
+        "Salomon",
+        "Aury",
+        "Camilo",
+        "Clara",
+        "Samuel"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Cris",
+        "Miguel",
+        "Frank",
+        "Fredy",
+        "Gloria"
+      ],
+      "thursday": [
+        "Aury",
+        "Sebas",
+        "Miguel",
+        "Deysy",
+        "Sergio"
+      ],
+      "friday": [
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo"
+      ]
+    },
+    "created_at": "2025-09-08T20:45:36.378770",
+    "week_start": "2025-09-15T00:00:00"
+  },
+  "2025-09-22": {
+    "schedule": {
+      "monday": [
+        "Aury",
+        "Miguel",
+        "Clara",
+        "Sebas",
+        "Samuel",
+        "Frank"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Miguel",
+        "Deysy",
+        "Camilo",
+        "Salomon",
+        "Aury"
+      ],
+      "thursday": [
+        "Camilo",
+        "Salomon",
+        "Clara",
+        "Frank",
+        "Samuel",
+        "Sebas"
+      ],
+      "friday": [
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio"
+      ]
+    },
+    "created_at": "2025-09-08T20:45:42.742813",
+    "week_start": "2025-09-22T00:00:00"
+  },
+  "2025-09-29": {
+    "schedule": {
+      "monday": [
+        "Cris",
+        "Frank",
+        "Sebas",
+        "Samuel",
+        "Fredy",
+        "Camilo"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Samuel",
+        "Clara",
+        "Miguel",
+        "Salomon",
+        "Gloria"
+      ],
+      "thursday": [
+        "Aury",
+        "Sergio",
+        "Clara",
+        "Salomon",
+        "Camilo"
+      ],
+      "friday": [
+        "Deysy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ]
+    },
+    "created_at": "2025-09-08T20:45:48.465439",
+    "week_start": "2025-09-29T00:00:00"
+  },
+  "2025-10-06": {
+    "schedule": {
+      "monday": [
+        "Gloria",
+        "Sebas",
+        "Camilo",
+        "Frank",
+        "Aury",
+        "Sergio"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Clara",
+        "Deysy",
+        "Fredy",
+        "Samuel",
+        "Camilo"
+      ],
+      "thursday": [
+        "Frank",
+        "Miguel",
+        "Salomon",
+        "Cris",
+        "Sebas"
+      ],
+      "friday": [
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:22.681600",
+    "week_start": "2025-10-06T00:00:00"
+  },
+  "2025-09-16": {
+    "schedule": {
+      "monday": [
+        "Sebas",
+        "Gloria",
+        "Frank",
+        "Fredy",
+        "Cris",
+        "Aury"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Camilo",
+        "Clara",
+        "Samuel",
+        "Miguel",
+        "Sergio"
+      ],
+      "thursday": [
+        "Sebas",
+        "Frank",
+        "Deysy",
+        "Aury",
+        "Miguel",
+        "Salomon"
+      ],
+      "friday": [
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:44.987300",
+    "week_start": "2025-09-16T00:00:00"
+  },
+  "2025-09-23": {
+    "schedule": {
+      "monday": [
+        "Aury",
+        "Deysy",
+        "Sebas",
+        "Camilo",
+        "Frank",
+        "Samuel"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Sebas",
+        "Miguel",
+        "Samuel",
+        "Camilo",
+        "Salomon"
+      ],
+      "thursday": [
+        "Miguel",
+        "Aury",
+        "Frank",
+        "Clara",
+        "Salomon"
+      ],
+      "friday": [
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:47.318256",
+    "week_start": "2025-09-23T00:00:00"
+  },
+  "2025-09-30": {
+    "schedule": {
+      "monday": [
+        "Miguel",
+        "Aury",
+        "Samuel",
+        "Sebas",
+        "Cris",
+        "Camilo"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Frank",
+        "Salomon",
+        "Fredy",
+        "Clara",
+        "Gloria"
+      ],
+      "thursday": [
+        "Sergio",
+        "Camilo",
+        "Clara",
+        "Salomon",
+        "Samuel",
+        "Aury"
+      ],
+      "friday": [
+        "Deysy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:51.734918",
+    "week_start": "2025-09-30T00:00:00"
+  },
+  "2025-10-07": {
+    "schedule": {
+      "monday": [
+        "Clara",
+        "Deysy",
+        "Fredy",
+        "Frank",
+        "Miguel",
+        "Cris"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Samuel",
+        "Gloria",
+        "Frank",
+        "Camilo",
+        "Miguel"
+      ],
+      "thursday": [
+        "Sebas",
+        "Aury",
+        "Sergio",
+        "Camilo",
+        "Salomon"
+      ],
+      "friday": [
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:54.106801",
+    "week_start": "2025-10-07T00:00:00"
+  },
+  "2025-10-14": {
+    "schedule": {
+      "monday": [
+        "Aury",
+        "Samuel",
+        "Clara",
+        "Deysy",
+        "Frank",
+        "Miguel"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Camilo",
+        "Salomon",
+        "Frank",
+        "Aury",
+        "Samuel"
+      ],
+      "thursday": [
+        "Sergio",
+        "Clara",
+        "Salomon",
+        "Sebas",
+        "Miguel"
+      ],
+      "friday": [
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:55.912519",
+    "week_start": "2025-10-14T00:00:00"
+  },
+  "2025-10-21": {
+    "schedule": {
+      "monday": [
+        "Cris",
+        "Miguel",
+        "Gloria",
+        "Samuel",
+        "Aury",
+        "Deysy"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Clara",
+        "Salomon",
+        "Camilo",
+        "Fredy",
+        "Frank"
+      ],
+      "thursday": [
+        "Aury",
+        "Sebas",
+        "Clara",
+        "Samuel",
+        "Camilo",
+        "Salomon"
+      ],
+      "friday": [
+        "Sergio",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ]
+    },
+    "created_at": "2025-09-08T20:46:58.242080",
+    "week_start": "2025-10-21T00:00:00"
+  },
+  "2025-10-28": {
+    "schedule": {
+      "monday": [
+        "Miguel",
+        "Aury",
+        "Gloria",
+        "Salomon",
+        "Clara",
+        "Cris"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Samuel",
+        "Fredy",
+        "Clara",
+        "Frank",
+        "Sebas"
+      ],
+      "thursday": [
+        "Sergio",
+        "Camilo",
+        "Frank",
+        "Sebas",
+        "Miguel"
+      ],
+      "friday": [
+        "Deysy",
+        "Aury",
+        "Salomon",
+        "Samuel"
+      ]
+    },
+    "created_at": "2025-09-08T20:47:00.195222",
+    "week_start": "2025-10-28T00:00:00"
+  },
+  "2025-11-04": {
+    "schedule": {
+      "monday": [
+        "Fredy",
+        "Aury",
+        "Clara",
+        "Miguel",
+        "Deysy",
+        "Camilo"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Aury",
+        "Samuel",
+        "Sergio",
+        "Miguel",
+        "Salomon"
+      ],
+      "thursday": [
+        "Sebas",
+        "Samuel",
+        "Frank",
+        "Salomon"
+      ],
+      "friday": [
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris"
+      ]
+    },
+    "created_at": "2025-09-08T20:47:01.851432",
+    "week_start": "2025-11-04T00:00:00"
+  },
+  "2025-11-11": {
+    "schedule": {
+      "monday": [
+        "Aury",
+        "Clara",
+        "Sebas",
+        "Salomon",
+        "Samuel",
+        "Deysy"
+      ],
+      "tuesday": [
+        "Frank",
+        "Miguel",
+        "Sebas",
+        "Aury",
+        "Salomon",
+        "Samuel",
+        "Clara",
+        "Camilo",
+        "Gloria",
+        "Cris",
+        "Fredy",
+        "Sergio",
+        "Deysy",
+        "Fer",
+        "Chechito"
+      ],
+      "wednesday": [
+        "Clara",
+        "Samuel",
+        "Gloria",
+        "Miguel",
+        "Aury"
+      ],
+      "thursday": [
+        "Salomon",
+        "Sergio",
+        "Camilo",
+        "Frank",
+        "Cris"
+      ],
+      "friday": [
+        "Fredy",
+        "Frank",
+        "Miguel",
+        "Sebas"
+      ]
+    },
+    "created_at": "2025-09-08T20:47:03.171267",
+    "week_start": "2025-11-11T00:00:00"
+  }
+}
